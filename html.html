@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My YouTube Channel</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background: #ff0000;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid #d30000;
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+        }
+
+        /* Navigation Bar Styles */
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 40px;
+            margin: 20px auto;
+            max-width: 1200px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            font-size: 2.5em;
+            color: #ff0000;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            max-width: 500px;
+            height: 280px;
+            border-radius: 8px;
+        }
+
+        .cta {
+            text-align: center;
+            background-color: #ff0000;
+            padding: 30px;
+            margin-top: 30px;
+            border-radius: 8px;
+        }
+
+        .cta p {
+            font-size: 1.5em;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .cta button {
+            font-size: 1.2em;
+            padding: 15px 30px;
+            background-color: #d30000;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta button:hover {
+            background-color: #b20000;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 1em;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            color: #ff0000;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to My YouTube Channel</h1>
+        <p>check out my videos, tutorials and gaming vids</p>
+    </header>
+
+    <!-- Search bar -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#videos">Featured Videos</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About My Channel</h2>
+        <p>Welcome to my YouTube channel! I'm Callum , and I create content that ranges from Gaming videos, IRL content, tutorials . Whether you're looking for informative videos, entertainment, or just some fun, you'll find it here!</p>
+    </section>
+
+    <!-- Featured Videos Section -->
+    <section id="videos">
+        <h2>Featured Videos</h2>
+        <div class="video-container">
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/4juiBBQraYs?si=90UiTaciTN8JF2Xx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/p4DDwm_xxh4?si=xyOvCd7FqO3x8mOo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>           
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/1uIADOvHFzc?si=yOE2MSnVbh6Gpvbt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>        </div>
+    </section>   
+   <section id="subscribe" class="cta">
+        <p>Don't miss out on more great content!</p>
+        <a href="https://youtube.com/@callum123create?si=IDNypxwiQTdjOSK3" target="_blank">
+            <button>Subscribe Now</button>
+			
+        </a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>If you have any questions, collaboration offers, or just want to chat, feel free to reach out to me!</p>
+        <ul>
+            <li>Email: <a href="callum123create@gmail.com">callum123create@gmail.com </a></li>
+           
+        </ul>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Callum123creates. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
